@@ -45,4 +45,4 @@ Example 2:
 
 ## 📊 Stats
 - Runtime: 6 ms
-- Memory: 44.02 MB
+- Memory: 43.97 MB
